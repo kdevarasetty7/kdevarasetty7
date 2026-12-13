@@ -37,7 +37,7 @@ I also play ArchMC as `linga676767`.
 kaushal = {
   alias: "linga676767",
   pronouns: "he/him",
-  role: "Web Developer",
+  role: "Web Developer and learning Game developement",
   focus: "HTML & CSS",
   languages: [
     "HTML",
@@ -214,7 +214,7 @@ Test on every screen, add animations.
 
 <table>
 <tr><td><a href="https://github.com/kdevarasetty7/serverauth"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=serverauth&theme=tokyonight&hide_border=true&bg_color=00000000" alt="serverauth" /></a></td><td><a href="https://github.com/kdevarasetty7/apex-drift-v2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=apex-drift-v2&theme=tokyonight&hide_border=true&bg_color=00000000" alt="apex-drift-v2" /></a></td></tr>
-<tr><td><a href="https://github.com/kdevarasetty7/linga-anticheat-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=linga-anticheat-system&theme=tokyonight&hide_border=true&bg_color=00000000" alt="linga-anticheat-system" /></a></td><td><a href="https://github.com/kdevarasetty7/bed-defence-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=bed-defence-lab&theme=tokyonight&hide_border=true&bg_color=00000000" alt="bed-defence-lab" /></a></td></tr>
+<tr><td><a href="https://github.com/kdevarasetty7/linga-anticheat-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=linga-anticheat-system&theme=tokyonight&hide_border=true&bg_color=00000000" alt="linga-anticheat-system" /></a></td><td><a href="https://github.com/kdevarasetty7/bedwars-shop-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=bedwars-shop-api&theme=tokyonight&hide_border=true&bg_color=00000000" alt="bedwars-shop-api" /></a></td></tr>
 <tr><td><a href="https://github.com/kdevarasetty7/https://github.com/kdevarasetty7/eaglerclient-sniffer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=eaglerclient-sniffer&theme=tokyonight&hide_border=true&bg_color=00000000" alt="eaglerclient-sniffer" /></a></td><td><a href="https://github.com/kdevarasetty7/customchattag-preview"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=customchattag-preview&theme=tokyonight&hide_border=true&bg_color=00000000" alt="customchattag-preview" /></a></td></tr>
 </table>
 
@@ -222,10 +222,13 @@ Test on every screen, add animations.
 
 ## 🔨 Recently Working On (Includes mega-projects!)
 
-- ⛏️ [linga-anticheat-system](https://github.com/kdevarasetty7/bed-defence-lab)
-- ⛏️ [eaglerhackclient-sniffer](https://github.com/kdevarasetty7/eaglerhackclient-sniffer)
+- 🛡️ [linga-anticheat-system](https://github.com/kdevarasetty7/bed-defence-lab)
+- 🕵 [eaglerhackclient-sniffer](https://github.com/kdevarasetty7/eaglerhackclient-sniffer)
 - 🛒 [bedwars-shop-api](https://github.com/kdevarasetty7/bedwars-shop-api)
-- 🌐 [My website](https://kaushaldevarasetty.pages.dev/)
+- 🌐 [My developement website](https://kaushaldevarasetty.pages.dev/)
+- 🔑 [serverauth](https://github.com/kdevarasetty7/serverauth)
+- ⛏️ [eaglerhackclient-sniffer](https://github.com/kdevarasetty7/eaglerhackclient-sniffer)
+- 🌐 [My pre-made website](httpsL//toxin.cc/linga676767)
 
 <img src="divider.svg" width="100%" alt="" />
 
