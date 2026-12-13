@@ -84,9 +84,9 @@ Task and habit trackers built with plain HTML, CSS and JavaScript.
 ### ⛏️ Minecraft Projects
 **Built around ArchMC**
 
-Demos and experiments for the ArchMC server, like shopkeepers and bed defense setups.
+Experiments for the Minecraft servers, like api plugins, using inspiration from other webs and anticheat development.
 
-[bedwars-shop-api](https://github.com/kdevarasetty7/bedwars-shop-api) · [bed-defence-lab](https://github.com/kdevarasetty7/bed-defence-lab)
+[eaglerhackclient-sniffer](https://github.com/kdevarasetty7/eaglerhackclient-sniffer) · [linga-anticheat-system](https://github.com/kdevarasetty7/linga-anticheat-system)
 
 </td>
 </tr>
@@ -213,8 +213,8 @@ Test on every screen, add animations.
 ## 📌 My Repos
 
 <table>
-<tr><td><a href="https://github.com/kdevarasetty7/cyber-beat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=cyber-beat&theme=tokyonight&hide_border=true&bg_color=00000000" alt="cyber-beat" /></a></td><td><a href="https://github.com/kdevarasetty7/apex-drift-v2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=apex-drift-v2&theme=tokyonight&hide_border=true&bg_color=00000000" alt="apex-drift-v2" /></a></td></tr>
-<tr><td><a href="https://github.com/kdevarasetty7/habit-pulse"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=habit-pulse&theme=tokyonight&hide_border=true&bg_color=00000000" alt="habit-pulse" /></a></td><td><a href="https://github.com/kdevarasetty7/taskflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=taskflow&theme=tokyonight&hide_border=true&bg_color=00000000" alt="taskflow" /></a></td></tr>
+<tr><td><a href="https://github.com/kdevarasetty7/serverauth"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=serverauth&theme=tokyonight&hide_border=true&bg_color=00000000" alt="serverauth" /></a></td><td><a href="https://github.com/kdevarasetty7/apex-drift-v2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=apex-drift-v2&theme=tokyonight&hide_border=true&bg_color=00000000" alt="apex-drift-v2" /></a></td></tr>
+<tr><td><a href="https://github.com/kdevarasetty7/linga-anticheat-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=linga-anticheat-system&theme=tokyonight&hide_border=true&bg_color=00000000" alt="linga-anticheat-system" /></a></td><td><a href="https://github.com/kdevarasetty7/taskflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=taskflow&theme=tokyonight&hide_border=true&bg_color=00000000" alt="taskflow" /></a></td></tr>
 <tr><td><a href="https://github.com/kdevarasetty7/bedwars-shop-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=bedwars-shop-api&theme=tokyonight&hide_border=true&bg_color=00000000" alt="bedwars-shop-api" /></a></td><td><a href="https://github.com/kdevarasetty7/bed-defence-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kdevarasetty7&repo=bed-defence-lab&theme=tokyonight&hide_border=true&bg_color=00000000" alt="bed-defence-lab" /></a></td></tr>
 </table>
 
