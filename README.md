@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Hey, I'm Kaushal. Developer." width="100%" />
+<img src="banner.svg" alt="Hey, I'm Kaushal 👋. Developer." width="100%" />
 
 <br>
 
@@ -26,7 +26,7 @@ I'm **Kaushal**, a **web developer**. I mostly work with **HTML and CSS**, and I
 
 I like turning ideas into things people can actually click on: games, small tools and web apps. Most of my projects start with "what if I built that?"
 
-I also play ArchMC as `linga676767`.
+I also play ArchMC v1.8.9 as `linga676767`.
 
 > 💬 *"Can I build it better?"*
 
@@ -227,8 +227,8 @@ Test on every screen, add animations.
 - 🛒 [bedwars-shop-api](https://github.com/kdevarasetty7/bedwars-shop-api)
 - 🌐 [My developement website](https://kaushaldevarasetty.pages.dev/)
 - 🔑 [serverauth](https://github.com/kdevarasetty7/serverauth)
-- ⛏️ [eaglerhackclient-sniffer](https://github.com/kdevarasetty7/eaglerhackclient-sniffer)
-- 🌐 [My pre-made website](httpsL//toxin.cc/linga676767)
+- 🏷️ [customchattag-preview](https://github.com/kdevarasetty7/customchattag-preview)
+- 🌐 [My pre-made website](https://toxin.cc/linga676767)
 
 <img src="divider.svg" width="100%" alt="" />
 
