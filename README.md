@@ -272,3 +272,11 @@ Test on every screen, add animations.
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:3178c6,100:0b0f1a&section=footer&animation=fadeIn" alt="" width="100%" />
 
 </div>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdevarasetty7/kdevarasetty7/output/snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/kdevarasetty7/kdevarasetty7/output/snake.svg" />
+</picture>
+
+</div>
