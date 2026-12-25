@@ -6,7 +6,7 @@
 
 [![Toxin](https://img.shields.io/badge/TOXIN-linga676767-ff4d6d?style=for-the-badge&labelColor=0b0f1a)](https://toxin.cc/linga676767)
 [![GitHub](https://img.shields.io/badge/GITHUB-kdevarasetty7-3178c6?style=for-the-badge&labelColor=0b0f1a&logo=github&logoColor=white)](https://github.com/kdevarasetty7)
-[![Website](https://img.shields.io/badge/WEBSITE-KAUSHALDEVARASETTY.PAGES.DEV-7aa8ff?style=for-the-badge&labelColor=0b0f1a)](https://kaushaldevarasettyportfolio.pages.dev/)
+[![Website](https://img.shields.io/badge/WEBSITE-PORTFOLIO-7aa8ff?style=for-the-badge&labelColor=0b0f1a)](https://kaushaldevarasettyportfolio.pages.dev/)
 
 <br>
 
