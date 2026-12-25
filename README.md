@@ -140,7 +140,7 @@ Experiments for the Minecraft servers, like api plugins, using inspiration from 
 
 ### 🌐 Websites & Pages
 
-Clean, fast pages built with semantic HTML and hand-written CSS.
+Clean, fast pages built with semantic HTML and hand-written CSS. Also happy for hiring!
 
 </td>
 <td width="33%" valign="top">
@@ -154,7 +154,7 @@ Designs that look good on phones, tablets and desktops, using Flexbox and Grid.
 
 ### ✨ Animations & Polish
 
-Hover effects, transitions and keyframe animations that make pages feel alive.
+Hover effects, transitions and keyframe animations that make pages feel alive. Also happy for beta-testing!
 
 </td>
 </tr>
